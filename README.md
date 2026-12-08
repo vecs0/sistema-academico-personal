@@ -18,8 +18,11 @@ Plataforma de gestión académica para la Universidad Católica «Nuestra Señor
 </div>
 
 > [!NOTE]
-> **Repositorio principal y oficial:** [github.com/dual-devs0/sistema-academico](https://github.com/dual-devs0/sistema-academico).
-> Este repositorio es una copia personal que muestro en mi portafolio. Incluye el rediseño visual más reciente.
+> **Proyecto en equipo.** Repositorio original: [dual-devs0/sistema-academico](https://github.com/dual-devs0/sistema-academico). Esta es mi copia personal para el portafolio e incluye el rediseño visual más reciente (v2.1).
+>
+> **Mi rol:** Backend (FastAPI): COMPLETAR · App móvil (Expo): COMPLETAR · Frontend web: COMPLETAR · Tests y CI: COMPLETAR
+>
+> **Demo en vivo:** [sistema-academico-alpha.vercel.app](https://sistema-academico-alpha.vercel.app/login) · Usuarios de prueba más abajo. La primera carga puede tardar unos 30 s.
 
 ---
 
