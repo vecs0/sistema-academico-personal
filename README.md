@@ -20,7 +20,7 @@ Plataforma de gestión académica para la Universidad Católica «Nuestra Señor
 > [!NOTE]
 > **Proyecto en equipo.** Repositorio original: [dual-devs0/sistema-academico](https://github.com/dual-devs0/sistema-academico). Esta es mi copia personal para el portafolio e incluye el rediseño visual más reciente (v2.1).
 >
-> **Mi rol:** Backend (FastAPI): COMPLETAR · App móvil (Expo): COMPLETAR · Frontend web: COMPLETAR · Tests y CI: COMPLETAR
+> **Mi rol:** Desarrollé la mayor parte del proyecto: todo el frontend web (React), el backend (FastAPI) incluida la asistencia por QR, la app móvil (Expo) desde cero y los tests automatizados.
 >
 > **Demo en vivo:** [sistema-academico-alpha.vercel.app](https://sistema-academico-alpha.vercel.app/login) · Usuarios de prueba más abajo. La primera carga puede tardar unos 30 s.
 
